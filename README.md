@@ -1,0 +1,2 @@
+# Multi Modal Rumor Detection
+
